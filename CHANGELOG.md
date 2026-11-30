@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Changed
+- Updates to extents for Venezuela
 
 ## [1.6.1] - 2026-10-12
 ### Changed
